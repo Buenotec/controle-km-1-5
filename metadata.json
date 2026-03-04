@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Controle de KM - Viação UNI-v4",
+  "description": "Sistema corporativo para gestão de quilometragem de frotas de ônibus, focado em simplicidade para motoristas e robustez para gestores.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
